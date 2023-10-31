@@ -51,3 +51,14 @@
 
 - `recipe_id` references `recipes` table
 - `user_id` references `users` table
+
+## `ingredients`
+
+| column name   | data type  | details               |
+| ------------- | ---------- | --------------------- |
+| id            | integer    | not null, primary key |
+| recipe_id     | integer    | not null, foreign key |
+| name          | string     | not null              |
+| isVegan       | boolean    | not null              |
+
+- `recipe_id` references `recipes` table
