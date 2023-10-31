@@ -1,4 +1,6 @@
 # **Database Schema**
+![schemaCookEasy](https://github.com/MGWolverine/CookEasy/assets/110750394/e7a9206e-98b1-4f3c-a280-9311b419d274)
+
 
 ## `users`
 
